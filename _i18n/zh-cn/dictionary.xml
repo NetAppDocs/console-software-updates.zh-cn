@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <blocks>
   <block id="f6f16bb8e1efb9727b0dcf9a90373ffb" category="summary">在升级ONTAP存储系统之前，请了解每个ONTAP版本的优势和风险。</block>
-  <block id="b75c1aac9aa77f2c871639ef1dfb023d" category="doc">比较ONTAP版本以了解使用软件更新的优势和风险</block>
   <block id="49d68f82813e1841cdc24205608d8fe2" category="paragraph">在更新存储系统的ONTAP版本之前，比较并了解与ONTAP目标版本相关的优势和风险非常重要。</block>
   <block id="0634e55ef28524df4ddd4c1ddfd72bdd" category="paragraph">您可以选择目标版本并将其与当前版本进行比较，以了解在ONTAP上更新到特定版本的好处。您还可以看到将要解决的风险以及更新到特定版本的ONTAP时将出现的新风险（如果有）。</block>
   <block id="f3a29486bed19a90f2da6d007818b427" category="list-title">步骤</block>
@@ -20,11 +19,9 @@
   <block id="5283309105a904a39b6bafe0f67055f3" category="list-text">选择版本以查看功能优势和风险优势。</block>
   <block id="0fdb0ceffdc4d2d2cdb1f927a8e4bbe5" category="list-text">选择*开始更新*以启动更新过程。</block>
   <block id="8458cbd22efac91a6b68db38492fd62e" category="summary">修复ONTAP阻止程序并确认阻止您完成ONTAP更新的警告。</block>
-  <block id="26ba8b9b55e65dc6a858f236255efacb" category="doc">在ONTAP升级之前使用软件更新修复所有阻止程序</block>
   <block id="7d73325ccb71b4870e81c3c8734ba56e" category="paragraph">确定ONTAP存储系统的ONTAP目标版本后，您应该修复并确认所有阻止程序，并在更新ONTAP存储系统之前查看警告。</block>
   <block id="94a69c4493d5709adca25152bd529966" category="paragraph">在更新软件之前，您必须修复并确认所有阻止程序。</block>
   <block id="ba38704965acbf6846952c2bb014de45" category="paragraph">控制台显示需要软件更新的集群列表。</block>
-  <block id="b9ba69413eb7f3ff93a8fb2231a03014" category="list-text">确定存储系统的ONTAP目标版本。有关识别ONTAP目标版本的信息，请参阅<block ref="811a6bc111a68a7468006fcebcb17b1a" category="inline-link-macro-rx"></block>。</block>
   <block id="33ba4cda6895a31680b2de36d86dab15" category="list-text">确定ONTAP目标版本后，选择“准备更新”以启动更新过程。</block>
   <block id="921328cf9f5d7f1029ee8f2b5eb6add6" category="paragraph">显示阻止程序和警告的列表。</block>
   <block id="0d3e45ea704fa7abdf905562392b0203" category="list-text">选择阻止程序以查看修复阻止程序的说明。</block>
@@ -35,7 +32,6 @@
   <block id="185674eb1bcbdcee59090d2a4854c5bd" category="list-text">选择“*确认*”选项卡来查看已修复的阻止程序。</block>
   <block id="46ab049c063b4859793fe4d01b477a97" category="list-text">选择*继续更新*以继续更新过程。</block>
   <block id="0fd40a88a795a27afa35dc3e7dbce97c" category="summary">更新您的ONTAP存储系统以利用新的和增强的功能。</block>
-  <block id="b999d3e2ca0d95fc761f8994426c1b75" category="doc">使用软件更新启动ONTAP更新</block>
   <block id="0ae470cfcd6da9622bf1c34549a18b77" category="paragraph">确定ONTAP目标版本、修复并确认所有阻止程序后，您现在可以启动ONTAP存储系统的更新。</block>
   <block id="84159d0a25239d2d4573172d023c46e7" category="list-text">阅读并接受最终用户许可协议。</block>
   <block id="7e6935bb4ba08bd2b040fec7140cefe8" category="paragraph">等待检索ONTAP映像。</block>
@@ -72,7 +68,6 @@
   <block id="4a43cddfeeabba4570c14c252dec0bd1" category="list-text">登录控制台。</block>
   <block id="3b16a9fc9b35a1c097a64ed8f9fc29ce" category="list-text">从控制台左侧导航中，选择“健康”&gt;“软件更新”。</block>
   <block id="20b41c007263bf3cb834352319595be6" category="summary">在继续进行ONTAP更新之前，请查看先决条件和要求。</block>
-  <block id="31dc6a15adf8edc01571240dc04fa15b" category="doc">准备使用软件更新来更新ONTAP</block>
   <block id="64b0076e7811183337cd856e7da0cf58" category="paragraph">在继续进行ONTAP更新之前，您应该查看先决条件和要求。您可以使用软件更新来验证系统、登录、网络访问和 Web 浏览器的准备情况。</block>
   <block id="f3d96e033470d8fb9d043aed29754d44" category="paragraph-title">所需的NetApp Console角色：</block>
   <block id="34333d2783171ddc2c4a2d45b04576db" category="inline-link-macro">了解控制台访问角色。</block>
@@ -83,7 +78,6 @@
   <block id="b34cd7f587984e9b254885f6d8640801" category="list-text">集群中的所有节点都在发送AutoSupport数据。</block>
   <block id="8cb2d0d931dcf081c2e6cdb9235d0efa" category="list-text">节点不应处于MetroCluster配置中。</block>
   <block id="2dc7ae12158353c62d51898b1414574d" category="summary">开始无缝、快速地更新您的ONTAP存储系统。</block>
-  <block id="798a6e52e04dbe32b660de894b56e6ec" category="doc">使用软件更新快速开始更新ONTAP</block>
   <block id="84d8735e89be78d4528fdfa1c141e25a" category="paragraph">以下是快速开始软件更新所需步骤的概述。每个步骤中的链接都会将您带到提供更多详细信息的页面。</block>
   <block id="06c2cea18679d64399783748fa367bdd" category="inline-image-macro">一个</block>
   <block id="a2d56436fc6737079209e6c74380c5fb" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block>审查先决条件</block>
@@ -101,9 +95,7 @@
   <block id="ca8a2087e5557e317599344687a57391" category="inline-image-macro">三</block>
   <block id="fb35cdd7029fec15aadbdddd879fa161" category="paragraph-title"><block ref="05b2444faffd66d76e88602ea7dd353f" category="inline-image-macro-rx" type="image"></block>下一步是什么？</block>
   <block id="a92f42e8a6bb6042f669f3abd9ce4ccc" category="paragraph">更新ONTAP存储系统后，您可以执行以下操作。</block>
-  <block id="20d07d8fbe66f0a93aa19234a6281583" category="paragraph"><block ref="64ffd4ac1c7206890e581f7b5a3f2be9" category="inline-link-macro-rx"></block> 。</block>
   <block id="941f5fc8c77cdb1bb6720e3caadbda45" category="summary">查看有关软件更新的常见问题的解答。</block>
-  <block id="b33588f2fe268cea60d6a81ad7835c4d" category="doc">软件更新常见问题解答</block>
   <block id="c2ef1770bf177f2640d7a770ceb5cd90" category="paragraph">如果您想了解有关软件更新的更多信息或需要任何故障排除帮助，您可以查看这些问题以获得快速解答。</block>
   <block id="8d1cd15cf644278ec02f2e4f7fac4a36" category="paragraph">*软件更新 URL 是什么？*</block>
   <block id="0d6e5faf80b288a1d3277954d0b55ae8" category="inline-link"><block ref="0d6e5faf80b288a1d3277954d0b55ae8" category="inline-link-rx"></block></block>
@@ -301,15 +293,12 @@
   <block id="a1123cd59d7bd876c080c33906ae65ce" category="list-text">*服务*：选择与问题相关的服务。例如，* NetApp Console* 特定于控制台内的工作流或功能的技术支持问题。</block>
   <block id="987df7518e2afb50a860647c832afd13" category="list-text">*系统*：如果适用于存储，请选择* Cloud Volumes ONTAP* 或 *On-Prem*，然后选择相关的工作环境。</block>
   <block id="8f8e8a86e5f52b6186a37bdf266c4320" category="paragraph">系统列表位于控制台组织范围内，并且您在顶部横幅中选择了控制台代理。</block>
-  <block id="77c89527ec8a9f89b24c5579d19b3b4b" category="paragraph"><block ref="77c89527ec8a9f89b24c5579d19b3b4b" category="inline-image-macro-rx" type="image"></block></block>
   <block id="178fdaf97b1d1577437f11ee9d5e5229" category="paragraph">此错误可能意味着 NSS 帐户及其关联的记录公司与NetApp Console帐户序列号的记录公司不同（即。960xxxx）或工作环境序列号。您可以使用以下选项之一寻求帮助：</block>
   <block id="e1100b46295d42ed50ba7a4630710164" category="section-title">管理您的支持案例</block>
   <block id="316508a3483178100806a9d44b49aba2" category="paragraph">您可以直接从控制台查看和管理活动和已解决的支持案例。您可以管理与您的 NSS 帐户和公司相关的案例。</block>
   <block id="9163e8bca6fd93c080d35ab49e3efdfa" category="list-text">在NetApp Console中，选择“帮助”&gt;“支持”。</block>
   <block id="2019fd19051c3ef493dbbb9ca65bab87" category="list-text">选择*案例管理*，如果出现提示，请将您的 NSS 帐户添加到控制台。</block>
   <block id="75e54e3a6fdbf43ed890669e079d7594" category="paragraph">*案例管理*页面显示与您的控制台用户帐户关联的 NSS 帐户相关的未结案例。这与出现在 *NSS 管理* 页面顶部的 NSS 帐户相同。</block>
-  <block id="8ac6be88c1aa79062825a147fb263b0e" category="list-text">通过选择<block ref="500a336e7ba1c54bcffba4e27bda4eb6" category="inline-image-macro-rx" type="image"></block>然后选择您想要显示的列。</block>
-  <block id="049b7b9fab1242f5e715952973c9474d" category="list-text">通过选择管理现有案例<block ref="7381d9baeaf62eb099ce84f1a21ed5ca" category="inline-image-macro-rx" type="image"></block>并选择其中一个可用选项：</block>
   <block id="776abbf4d80cbef17bd3c86ff37b2257" category="paragraph">需要进行支持注册才能获得针对NetApp Console及其存储解决方案和数据服务的技术支持。还需要支持注册才能启用Cloud Volumes ONTAP系统的关键工作流程。</block>
   <block id="ba4e23e03f4354a0f1ef2781272c8477" category="paragraph">注册支持并不能使NetApp获得云提供商文件服务的支持。有关云提供商文件服务、其基础设施或使用该服务的任何解决方案的技术支持，请参阅该产品文档中的“获取帮助”。</block>
   <block id="869a868c87f6fb61410cfd773b4f1bab" category="list-text">注册您的NetApp Console帐户序列号（您的 20 位 960xxxxxxxxx 序列号位于控制台中的“支持资源”页面上）。</block>
@@ -336,19 +325,35 @@
   <block id="043581d1236b7af801106bd8e6625593" category="admonition">仅当运行 ONTAP 9.10.1 或更高版本时，您才能使用此功能。</block>
   <block id="ece84330c58c78fbf01a4972ddd0296e" category="paragraph">此时将显示需要软件更新的群集列表。</block>
   <block id="324079baf078478689b1fffe292a58fa" category="list-text">确定您的存储系统的 ONTAP 目标版本。</block>
-  <block id="331ed5269367979dfabf03aff2ac4216" category="paragraph">有关识别 ONTAP 目标版本的信息，请参见 <block ref="811a6bc111a68a7468006fcebcb17b1a" category="inline-link-macro-rx"></block>。</block>
   <block id="d246ea0c2a3ee278bb9416ecc41e65d0" category="list-text">修复并确认 ONTAP 拦截器。</block>
-  <block id="edd344dfd779af2092f17f0f61d408c3" category="paragraph">有关修复阻止程序的信息，请参见 <block ref="a0c773d092c5c735a87bc32f8b10113b" category="inline-link-macro-rx"></block>。</block>
   <block id="ac1e940e4bc725e8939da550c7be6f8b" category="list-text">所有节点都应在 ONTAP 9.10.1 或更高版本上运行。</block>
   <block id="f56500d1f623ea9da301131f3ec22239" category="paragraph">仅当您运行的是 ONTAP 9.10.1 或更高版本时，您才能使用软件更新完成 ONTAP 更新。</block>
   <block id="22f284bcf4504118b4d7e9ed2bce2c2e" category="cell">9.12.1 及更高版本</block>
   <block id="b8e707d2be1c734648eb91b029352369" category="cell">9.10.1 至 9.12.1</block>
   <block id="0340357851e74773ea730e6a4dc54787" category="cell">9.8 至 9.10.1</block>
   <block id="6a154dcd02d5adba24e85f9985e9ef42" category="admonition">Cloud Volumes ONTAP 不支持软件更新。</block>
-  <block id="38fc1b337c0ea26463916fc2913205c1" category="paragraph"><block ref="38fc1b337c0ea26463916fc2913205c1" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="7019a39846e9a2c7f7a80eaba91e4a41" category="paragraph"><block ref="7019a39846e9a2c7f7a80eaba91e4a41" category="inline-image-macro-rx" type="image"></block></block>
-  <block id="1d593c3f7480ada9580d93cd753c3f93" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
-  <block id="872eaae7deb6035c20f9bfe6deefd03d" category="list-text">如果您需要刷新登录凭据令牌，<block ref="5444f6f0c3983523c8933a1864b2b390" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
   <block id="2b42ed8b95c44a18fed6f16125eff46e" category="sidebar">选择 ONTAP 目标版本 9.10.1 或更高版本</block>
   <block id="0ee40da0bf64949806c9488a6af02cd9" category="paragraph">软件更新需要有效的支持合同。</block>
+  <block id="3bb05197dcd48b176166dcb5012f8a48" category="doc">在软件更新中比较 ONTAP 版本</block>
+  <block id="909023b0c0f1814950e3bd194eff7848" category="doc">修复软件更新中的 ONTAP 阻止程序和警告</block>
+  <block id="831a964ace40920a830fc7af9902eba0" category="inline-link-macro">将 ONTAP 版本与软件更新进行比较</block>
+  <block id="35d9694a11f374a5973bc0f17b415b89" category="list-text">确定您的存储系统的 ONTAP 目标版本。有关识别 ONTAP 目标版本的信息，请参见 <block ref="a0bfa8805ab7db8e50f13af6753da603" category="inline-link-macro-rx"></block>。</block>
+  <block id="79833760484d5dee9033668e0bc8a254" category="doc">在软件更新中启动 ONTAP 更新</block>
+  <block id="46c3b82a8c174ee17ea5230b72d30fcd" category="paragraph">有关识别 ONTAP 目标版本的信息，请参见 <block ref="a0bfa8805ab7db8e50f13af6753da603" category="inline-link-macro-rx"></block>。</block>
+  <block id="75bab4206d7be356e14412da05e58915" category="inline-link-macro">使用软件更新修复 ONTAP 拦截程序和警告</block>
+  <block id="458ee7c2789c4eb1f053428db463606f" category="paragraph">有关修复阻止程序的信息，请参见 <block ref="0a0df430679dfb5e93adea513592bdb3" category="inline-link-macro-rx"></block>。</block>
+  <block id="f924ced1a25e770e1244b1ab08beb2d7" category="doc">验证软件更新中 ONTAP 更新的状态</block>
+  <block id="c3c936ca27663dd60fad2d80666fbb45" category="doc">在软件更新中更新 ONTAP 的前提条件</block>
+  <block id="00aa1b8a9615c171cda17751bab406de" category="doc">在软件更新中快速开始更新 ONTAP</block>
+  <block id="98b4d5edb477fac5b11dd43e884beb61" category="paragraph"><block ref="2f43376abcbec5babf33cf3bc8cbac0a" category="inline-link-macro-rx"></block>。</block>
+  <block id="d203726f33273546f5b9ab496f6855e5" category="doc">有关软件更新的常见问题</block>
+  <block id="9cda6e057b80af072c46d398b6147a0e" category="doc">获取软件更新方面的帮助</block>
+  <block id="6a01d74a3f012349cadafc7f0c97c86d" category="paragraph"><block ref="6a01d74a3f012349cadafc7f0c97c86d" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="e461a14ef18284f75a2b6063d614da64" category="list-text">通过选择 <block ref="561341289de713dd5ea2cd49d1743cab" category="inline-image-macro-rx" type="image"></block> 然后选择要显示的列来更改表格中显示的列。</block>
+  <block id="cb70a108f4a6413201209cb4b6024938" category="list-text">通过选择 <block ref="babe7781192bcd33c63a8532a0937e8b" category="inline-image-macro-rx" type="image"></block> 并选择一个可用选项来管理现有个案：</block>
+  <block id="78d291a131fb94757039f284f2381b27" category="doc">在 NetApp Console 中注册支持</block>
+  <block id="9c0825883c050c64e9b59af470120939" category="paragraph"><block ref="9c0825883c050c64e9b59af470120939" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
+  <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">这是一个系统生成的 ID，映射到您的电子邮件。在 *NSS Management* 页面上，您可以从 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中显示您的电子邮件。</block>
+  <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">如果您需要刷新登录凭据令牌，<block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 菜单中还有 *Update Credentials* 选项。</block>
 </blocks>

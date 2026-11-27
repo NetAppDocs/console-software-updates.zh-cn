@@ -4,6 +4,7 @@
 
 
 
+[[ontap-update]]
 === ONTAP更新
 
 BlueXP software updates服务通过降低风险并确保客户能够充分利用ONTAP功能，为用户提供无缝的更新体验。

@@ -4,7 +4,7 @@ permalink: get-started/software-updates-faq.html
 keywords: ontap update faq, ontap update frequently asked questions, software updates faq, software updates frequently asked questions, troubleshooting 
 summary: 查看有关软件更新的常见问题的解答。 
 ---
-= 软件更新常见问题解答
+= 有关软件更新的常见问题
 :allow-uri-read: 
 :icons: font
 :imagesdir: ../media/

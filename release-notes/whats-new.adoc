@@ -15,10 +15,12 @@ summary: 了解软件更新中引入的新功能和增强功能。
 
 
 
+[[06-october-2025]]
 == 2025年10月6日
 
 
 
+[[bluexp-software-updates-is-now-software-updates]]
 === BlueXP software updates现在是软件更新
 
 BlueXP software updates已重命名为软件更新。
@@ -27,6 +29,7 @@ BlueXP software updates已重命名为软件更新。
 
 
 
+[[bluexp-is-now-netapp-console]]
 === BlueXP现在是NetApp Console
 
 NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内部和云环境中集中管理NetApp存储和NetApp Data Services，提供实时洞察、更快的工作流程和简化的管理，并且高度安全且合规。
@@ -35,30 +38,36 @@ NetApp Console建立在增强和重组的BlueXP基础之上，可在企业级内
 
 
 
+[[12-may-2025]]
 == 2025年5月12日
 
 
 
+[[bluexp-access-role-needed]]
 === 需要BlueXP访问角色
 
 现在，您需要以下访问角色之一来安装软件更新：*组织管理员*、*文件夹或项目管理员*、*存储管理员*、*存储查看器*或*存储健康专家*。具有存储查看器角色的用户具有与软件更新相关的各种权限，但不能安装软件更新。link:https://docs.netapp.com/us-en/bluexp-setup-admin/reference-iam-predefined-roles.html["了解BlueXP访问角色。"^]
 
 
 
+[[02-april-2025]]
 == 2025年4月2日
 
 
 
+[[mitigated-risks]]
 === 降低风险
 
 在BlueXP software updates的摘要部分，您现在可以查看操作系统更新可以缓解的风险总数。这使得用户能够评估其安装基础的安全性和稳定性改进。
 
 
 
+[[07-august-2024]]
 == 2024年8月7日
 
 
 
+[[ontap-update]]
 === ONTAP更新
 
 BlueXP software updates服务通过降低风险并确保客户能够充分利用ONTAP功能，为用户提供无缝的更新体验。
